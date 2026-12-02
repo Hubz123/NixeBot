@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Nixe</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+         max-width: 780px; margin: 0 auto; padding: 40px 22px 80px;
+         line-height: 1.65; color: #1e2329; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color:#e6e8eb; background:#16181c; } a { color:#8ea1ff; } }
+  h1 { font-size: 30px; margin-bottom: 4px; }
+  h2 { font-size: 20px; margin-top: 34px; border-bottom: 1px solid #e1e4e8; padding-bottom: 6px; }
+  .sub { color: #5a6472; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 15px; }
+  th, td { border: 1px solid #d8dbe0; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f2f4f7; }
+  code { background: #f2f4f7; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+  .note { background: #f2f4f7; border-left: 4px solid #5865f2; padding: 12px 16px; border-radius: 6px; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="sub">Nixe Discord bot &middot; Last updated: 2 December 2026</p>
+
+<p>This policy explains what data the Nixe Discord bot ("Nixe", "the bot") collects,
+why it collects it, how long it is kept, and how you can have it deleted.</p>
+
+<h2>1. Who we are</h2>
+<p>Nixe is a private Discord bot operated by a single administrator
+("the operator"). Contact: <strong>crazyhibas11@gmail.com</strong>.</p>
+
+<h2>2. What data we process</h2>
+<table>
+  <tr><th>Data</th><th>Why</th><th>Where it is stored</th></tr>
+  <tr>
+    <td>Message text, attachments and embeds in channels where the bot is enabled</td>
+    <td>To answer mentions and replies, run moderation filters, extract search
+        keywords, and summarise linked pages</td>
+    <td>Processed in memory; not retained as a raw message log</td>
+  </tr>
+  <tr>
+    <td>Discord user ID, display name and nickname</td>
+    <td>To address you correctly and to keep your conversation memory separate
+        from other users</td>
+    <td>JSON files on the operator's private machine</td>
+  </tr>
+  <tr>
+    <td>Compact per-user memory and conversation summaries</td>
+    <td>So the bot can stay coherent across a conversation instead of resetting
+        on every message</td>
+    <td>JSON files on the operator's private machine</td>
+  </tr>
+  <tr>
+    <td>Moderation evidence: user ID, message ID, reason, timestamp</td>
+    <td>To record bans and timeouts so they can be reviewed or appealed</td>
+    <td>JSON files on the operator's private machine</td>
+  </tr>
+  <tr>
+    <td>Member join/leave events, roles, and an aggregate count of online members</td>
+    <td>Autorole, moderation permissions, and a health dashboard for the server
+        owner</td>
+    <td>Held in memory; only the aggregate online count is exposed, and no
+        presence history is stored</td>
+  </tr>
+</table>
+
+<h2>3. What we do not collect</h2>
+<ul>
+  <li>We do not read channels the bot has not been enabled in.</li>
+  <li>We do not read direct messages unless you send one to the bot.</li>
+  <li>We do not collect email addresses, passwords, payment data, or phone numbers.</li>
+  <li>We do not build per-user presence or activity profiles.</li>
+  <li>We do not sell data to anyone.</li>
+</ul>
+
+<h2>4. Third parties</h2>
+<p>To generate a reply, the relevant message text is sent to a hosted AI inference
+provider (<strong>Groq, Inc.</strong>, <a href="https://groq.com">groq.com</a>) over an
+encrypted connection. The provider processes the text only to return a completion.
+It is not used to train models, and no data is sold.</p>
+<p>Images and web pages you ask the bot to look up may be fetched from public
+search and hosting services in order to answer your request.</p>
+<p>No other third party receives your data.</p>
+
+<h2>5. How long data is kept</h2>
+<ul>
+  <li><strong>Conversation memory:</strong> bounded and rolling. Old entries decay
+      automatically as new ones are added.</li>
+  <li><strong>Moderation records:</strong> kept until the relevant ban or timeout
+      is lifted.</li>
+  <li><strong>Raw message text:</strong> not retained beyond the immediate request.</li>
+</ul>
+
+<h2>6. How to opt out and delete your data</h2>
+<ul>
+  <li><strong>Delete your stored memory:</strong> tell the bot to forget you
+      (e.g. <code>lupakan memori</code> / <code>forget my memory</code>). Your profile
+      and memory are removed from the bot's state.</li>
+  <li><strong>Server administrators</strong> can disable the bot per channel or per
+      guild at any time, which stops all further collection there.</li>
+  <li><strong>Request deletion by email:</strong> contact
+      <strong>crazyhibas11@gmail.com</strong> with your Discord user ID. We will delete the
+      stored data within 30 days and confirm by reply.</li>
+</ul>
+
+<h2>7. Security</h2>
+<p>Data is stored on the operator's private machine, which is not publicly
+reachable, and access is limited to the operator. Data is not encrypted at rest.
+We keep the stored data as small as possible so that a breach would expose little.</p>
+
+<h2>8. Children</h2>
+<p>Nixe is only available inside Discord servers and follows Discord's own minimum
+age requirement. We do not knowingly collect data from anyone below that age.</p>
+
+<h2>9. Changes</h2>
+<p>If this policy changes, the date at the top of this page is updated. Continued
+use of the bot after a change means you accept the updated policy.</p>
+
+<h2>10. Contact</h2>
+<p class="note">Questions or data requests: <strong>crazyhibas11@gmail.com</strong></p>
+
+<p style="margin-top:36px"><a href="terms.html">Terms of Service</a></p>
+
+</body>
+</html>

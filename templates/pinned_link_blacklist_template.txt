@@ -1,2 +1,0 @@
-# One domain per line
-free-nitro.xyz
